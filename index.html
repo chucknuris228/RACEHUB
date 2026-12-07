@@ -1,33 +1,112 @@
-<!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RACEHUB — симрейсинг в Алматы</title><meta name="description" content="RACEHUB — клуб автосимуляторов в Алматы: Drift, GT, F1, Rally. 70+ серверов, гонки с друзьями. Торайгырова 27.">
-<meta name="theme-color" content="#07070c"><link rel="icon" href="img/fav.png">
-<link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="assets/base.css">
-<style>:root{--bg:#07070c;--fg:#f3f3ff;--acc:#ff2a2a;--acc2:#00e5ff;--card:#12121c;--line:rgba(255,255,255,.1)}</style></head>
-<body class="sk-neon">
-<header class="nav"><a class="logo" href="#top">RACE<b style='color:var(--acc)'>HUB</b></a><div class="lang"><button data-l="kz">KZ</button><button data-l="ru">RU</button></div><a class="navcta" href="#book"><span data-ru="Записаться">Жазылу</span></a></header>
-<section class="hero" id="top"><div class="wrap hero-in">
-  <div class="htxt"><p class="kicker"><span data-ru="Drift">Drift</span><span data-ru="GT">GT</span><span data-ru="F1">F1</span><span data-ru="Rally">Rally</span></p>
-  <h1><span data-ru="Гонки">Достарыңмен</span><b data-ru="с друзьями.">жарыс.</b></h1>
-  <p class="lead" data-ru="Клуб автосимуляторов в Алматы: настоящие кокпиты, рули и педали. 70+ серверов — можно гоняться онлайн.">Алматыдағы автосимуляторлар клубы: нағыз кокпиттер, рульдер мен педальдар. 70+ сервер — онлайн жарысуға болады.</p>
-  <div class="btns"><a class="btn acc" href="#book"><span data-ru="Забронировать">Брондау</span></a><a class="btn ghost" href="#game"><span data-ru="Проверь реакцию">Реакцияңды тексер</span></a></div></div>
-  <div class="fan"><figure class="card c0"><img src="img/p8.webp" alt=""></figure><figure class="card c1"><img src="img/p4.webp" alt=""></figure><figure class="card c2"><img src="img/p3.webp" alt=""></figure></div>
-</div><div class="wrap stats"><div class="st"><b>70+</b><span data-ru="серверов для онлайн-гонок">онлайн-жарысқа сервер</span></div><div class="st"><b>1+1</b><span data-ru="по будням 15:00–20:00">жұмыс күндері 15:00–20:00</span></div></div></section>
-<section class="offers"><div class="wrap"><h2 class="rv"><span data-ru="Выбери">Дисциплинаңды</span><b data-ru="дисциплину.">таңда.</b></h2>
-<div class="ofg"><article class="of rv"><span class="ofn">01</span><div><h3 data-ru="Drift">Drift</h3><p data-ru="Управляемый занос на настоящем руле">Нағыз рульде басқарылатын сырғанау</p></div></article><article class="of rv"><span class="ofn">02</span><div><h3 data-ru="Formula 1">Formula 1</h3><p data-ru="Почувствуй скорость болида">Болидтің жылдамдығын сез</p></div></article><article class="of rv"><span class="ofn">03</span><div><h3 data-ru="GT">GT</h3><p data-ru="Кольцевые гонки на спорткарах">Спорткарлармен сақиналы жарыс</p></div></article><article class="of rv"><span class="ofn">04</span><div><h3 data-ru="Rally">Rally</h3><p data-ru="Грязь, гравий и прыжки">Балшық, қиыршық тас және секіріс</p></div></article></div></div></section>
-<section class="game" id="game"><div class="wrap game-in"><div class="gtxt"><h2><span data-ru="Проверь">Реакцияңды</span><b data-ru="реакцию.">тексер.</b></h2><p data-ru="Жди, пока погаснут огни, — и жми. Как на старте настоящей гонки.">Шамдар сөнгенше күт — сосын бас. Нағыз жарыстың басталуындай.</p></div><div class="rx" id="rx"><div class="lights"><i></i><i></i><i></i><i></i><i></i></div>
-   <button class="rxbtn" id="rxbtn"><span data-ru="Старт">Старт</span></button><p class="rxres" id="rxres"></p><p class="rxbest" id="rxbest"></p></div></div></section>
-<section class="gal"><div class="wrap"><h2 class="rv"><span data-ru="Это">Бұл —</span><b data-ru="мы.">біз.</b></h2><div class="galg"><figure class="rv"><img src="img/p6.webp" alt=""></figure><figure class="rv"><img src="img/p10.webp" alt=""></figure><figure class="rv"><img src="img/p2.webp" alt=""></figure><figure class="rv"><img src="img/p1.webp" alt=""></figure><figure class="rv"><img src="img/p7.webp" alt=""></figure><figure class="rv"><img src="img/p9.webp" alt=""></figure><figure class="rv"><img src="img/p5.webp" alt=""></figure><figure class="rv"><img src="img/p0.webp" alt=""></figure></div></div></section>
-<section class="book" id="book"><div class="wrap book-in"><div><h2><span data-ru="Оставьте">Өтінім</span><b data-ru="заявку.">қалдырыңыз.</b></h2><p data-ru="Заполните пару полей — сообщение уйдёт администратору готовым.">Бірнеше жолды толтырыңыз — хабарлама әкімшіге дайын күйде кетеді.</p></div><form class="bk" id="bk" onsubmit="return false">
-  <p class="lbl"><span data-ru="Что интересует">Не қызықтырады</span></p><div class="chips" id="chips"><button type="button" data-v="Drift" data-ru="Drift">Drift</button><button type="button" data-v="F1" data-ru="F1">F1</button><button type="button" data-v="GT" data-ru="GT">GT</button><button type="button" data-v="Rally" data-ru="Rally">Rally</button><button type="button" data-v="День рождения" data-ru="День рождения">Туған күн</button></div>
-  <div class="ff"><label><span data-ru="Дата">Күні</span><input type="date" data-k="date"></label><label><span data-ru="Время">Уақыты</span><input type="time" data-k="time"></label><label><span data-ru="Сколько человек">Неше адам</span><input type="number" min="1" inputmode="numeric" data-k="people" placeholder="4"></label><label><span data-ru="Имя">Аты</span><input data-k="name" autocomplete="name"></label></div>
-  <button class="btn acc big" id="send"><span data-ru="Отправить в WhatsApp">WhatsApp-қа жіберу</span></button>
-  
-</form></div></section>
-<section class="visit"><div class="wrap visit-in"><div><h2><span>Ждём</span><b data-ru="на трассе.">трассада.</b></h2><dl><dt><span data-ru="Адрес">Мекенжай</span></dt><dd><span data-ru="Торайгырова, 27">Торайғыров, 27</span></dd><dt><span data-ru="Телефон">Телефон</span></dt><dd><a href="tel:+77077766568">+7 707 776 65 68</a></dd><dt>Instagram</dt><dd><a href="https://instagram.com/racehub_simracing" target="_blank" rel="noopener">@racehub_simracing</a></dd></dl><div class="btns"><a class="btn acc" href="https://2gis.kz/almaty/search/RACEHUB%20%D1%81%D0%B8%D0%BC%D1%80%D0%B5%D0%B9%D1%81%D0%B8%D0%BD%D0%B3" target="_blank" rel="noopener"><span data-ru="Маршрут в 2GIS">2GIS-те бағыт</span></a><a class="btn ghost" href="#book"><span data-ru="Записаться">Жазылу</span></a></div></div>
-<figure class="rv"><img src="img/p4.webp" alt=""></figure></div></section>
-<footer><div class="wrap">RACE<b style='color:var(--acc)'>HUB</b> · <span data-ru="Алматы">Алматы</span></div></footer>
-<a class="fab" href="https://wa.me/77077766568" target="_blank" rel="noopener" aria-label="contact"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg></a>
-<div class="toast" id="toast"></div>
-<script>window.CFG={"wa": "77077766568", "walink": "https://wa.me/77077766568", "ig": "racehub_simracing", "name": "RACEHUB", "game": "reaction", "gp": {}};window.TX={"copied": ["Сообщение скопировано — вставьте в Direct", "Хабарлама көшірілді — Direct-ке қойыңыз"], "rx_wait": ["Ждите…", "Күтіңіз…"], "rx_go": ["ЖМИ!", "БАС!"], "rx_false": ["Фальстарт! Ещё раз", "Фальстарт! Тағы бір рет"], "rx_ms": ["Ваша реакция", "Реакцияңыз"], "rx_best": ["Лучшее", "Ең жақсы"], "rx_again": ["Ещё раз", "Тағы"], "rx_r": [["Пилот F1 🏆", "F1 ұшқышы 🏆"], ["Отлично!", "Керемет!"], ["Неплохо", "Жаман емес"], ["Нужна тренировка — приходите 😉", "Жаттығу керек — келіңіз 😉"]], "lk_hi": ["Больше", "Үлкенірек"], "lk_lo": ["Меньше", "Кішірек"], "lk_ok": ["Вы сбежали! 🔓", "Қашып шықтыңыз! 🔓"], "lk_fail": ["Не успели… Код был", "Үлгермедіңіз… Код:"], "lk_left": ["Попыток", "Мүмкіндік"], "lk_clue": ["Подсказка: сумма цифр —", "Кеңес: цифрлар қосындысы —"], "tg_score": ["Очки", "Ұпай"], "tg_tap": ["Нажмите, чтобы бросить", "Лақтыру үшін басыңыз"], "tg_end": ["Итог", "Нәтиже"], "tb_n": [["гость", "гостя", "гостей"], "қонақ"], "tb_s": [["уютный стол", "большая компания", "весь зал"], ["жайлы үстел", "үлкен компания", "бүкіл зал"]], "bq_pick": ["Букет", "Гүлшоқ"], "bd_zones": {"arm": ["Рука", "Қол"], "forearm": ["Предплечье", "Білек"], "chest": ["Грудь", "Кеуде"], "back": ["Спина", "Арқа"], "leg": ["Нога", "Аяқ"], "neck": ["Шея", "Мойын"], "ribs": ["Рёбра", "Қабырға"]}, "bd_pick": ["Выберите место", "Орынды таңдаңыз"], "bl_go": ["Старт!", "Бастау!"], "bl_end": ["Шариков", "Шар"], "bl_again": ["Ещё раз", "Тағы"], "bn_ratio": ["Пропорция", "Пропорция"], "bn_area": ["площадь", "ауданы"]}</script>
-<script src="assets/app.js"></script></body></html>
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RACEHUB — симрейсинг в Алматы · Торайгырова 27 · Аксай-2 13Б</title>
+<meta name="description" content="RACEHUB: автосимуляторы Drift, GT, F1, Rally. 70+ серверов, кокпиты Simagic, ультраширокие мониторы 49&quot;. Акция 1+1 по будням 16:00–20:00.">
+<meta name="theme-color" content="#0b0b0e"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🏁</text></svg>">
+<link rel="stylesheet" href="assets/core.css"><link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header class="nav"><a class="logo" href="#top"><b>RACE</b><i>HUB</i></a>
+ <nav><a href="#grid" data-kz="Класстар">Классы</a><a href="#pit" data-kz="Кокпит">Кокпит</a><a href="#promo">1+1</a><a href="#gp" data-kz="Гран-при">Гран-при</a><a href="#pits" data-kz="Филиалдар">Филиалы</a></nav>
+ <div class="tools"><button data-lang="ru" class="on">RU</button><button data-lang="kz">KZ</button><button class="snd" aria-label="Звук"><i></i><i></i><i></i><i></i></button></div></header>
+
+<!-- HERO: start lights -->
+<section class="hero" id="top">
+ <img class="hero-bg" src="img/drift.webp" alt="">
+ <div class="smoke"></div>
+ <div class="hud-l"><p>SIMRACING · ALMATY</p><p>70+ <span data-kz="сервер, онлайн ойна">серверов · играй онлайн</span></p></div>
+ <div class="hud-r"><p>LAP <b id="lapN">0</b>/∞</p><p>BEST <b id="best">--.---</b></p></div>
+ <div class="hero-in">
+  <h1><span>RACE</span><em>HUB</em></h1>
+  <p class="tag" data-kz="Достарыңды жина — кәдімгі кездесуді нағыз ГРАН-ПРИ-ге айналдырамыз">Собери друзей — превратим обычную встречу в настоящий ГРАН-ПРИ</p>
+  <div class="lights" id="lights"><i></i><i></i><i></i><i></i><i></i></div>
+  <button class="go" id="startBtn"><span data-kz="Стартқа тұр">На старт</span> <small data-kz="шамдар сөнгенде бас">жми, когда погаснут огни</small></button>
+  <p class="react" id="react"></p>
+ </div>
+ <div class="speedo"><b id="kmh">000</b><span>km/h</span><div class="rpm"><i id="rpm"></i></div></div>
+</section>
+
+<!-- GRID: disciplines (hover list) -->
+<section class="grid" id="grid">
+ <p class="sec-k">01 / <span data-kz="Класстар">Классы</span></p>
+ <h2 class="big" data-kz="Өз класыңды таңда.">Выбери свой класс.</h2>
+ <ul class="cls" id="cls">
+  <li data-img="drift"><span class="n">01</span><b>DRIFT</b><span class="d" data-kz="Түтін, бұрыш, тиянақты басқару">Дым, угол, полный контроль</span><span class="a">↗</span></li>
+  <li data-img="drift2"><span class="n">02</span><b>GT</b><span class="d" data-kz="Бөлек машина кластары мен трассалар">Разные классы машин и трассы</span><span class="a">↗</span></li>
+  <li data-img="cockpit"><span class="n">03</span><b>F1</b><span class="d" data-kz="Формула вайбы">Вайб Формулы 1</span><span class="a">↗</span></li>
+  <li data-img="newc"><span class="n">04</span><b>RALLY</b><span class="d" data-kz="Шаң, бұрылыс, адреналин">Грунт, повороты, адреналин</span><span class="a">↗</span></li>
+ </ul>
+ <img class="peek" id="peek" src="img/drift.webp" alt="">
+</section>
+
+<!-- PIT: equipment -->
+<section class="pit" id="pit">
+ <div class="pit-img rv"><img src="img/cockpit.webp" alt="Кокпит RACEHUB"><span class="tagline" data-kz="Racehub-та достармен жарыс">Гонки с друзьями в Racehub</span></div>
+ <div class="pit-t">
+  <p class="sec-k">02 / <span data-kz="Кокпит">Кокпит</span></p>
+  <h2 class="big" data-kz="Жаңа зал. Жаңа кокпиттер.">Новый зал. Новые кокпиты.</h2>
+  <p class="lead" data-kz="Зал кеңірек әрі жайлырақ болды, кокпиттер мен техника жаңарды.">Новый зал стал просторнее и уютнее, а кокпиты и техника — обновлены.</p>
+  <div class="tele">
+   <div class="t rv"><small>WHEELBASE</small><b>Simagic</b></div>
+   <div class="t rv"><small data-kz="ТЕЛЕДИДАР">ТЕЛЕВИЗОРЫ</small><b>55″</b></div>
+   <div class="t rv"><small data-kz="МОНИТОРЛАР">МОНИТОРЫ</small><b>49″ <em>ultrawide</em></b></div>
+   <div class="t rv"><small data-kz="СЕРВЕРЛЕР">СЕРВЕРЫ</small><b>70+</b></div>
+  </div>
+  <p class="shoes" data-kz="👟 Және жаңалық: енді аяқ киіммен ойнауға болады!">👟 И приятная новость: теперь можно играть в обуви!</p>
+ </div>
+</section>
+
+<!-- PROMO 1+1 -->
+<section class="promo" id="promo">
+ <div class="promo-l rv">
+  <p class="sec-k">03 / <span data-kz="Акция">Акция</span></p>
+  <h2 class="mega">1<i>+</i>1</h2>
+  <p class="lead" data-kz="Екі есе көп жарыс — тек бір сағатқа төле!">Катайся вдвое больше — плати только за час!</p>
+  <ul class="ticks"><li data-kz="✅ 1 сағат + 1 сағат ТЕГІН">✅ 1 час + 1 час БЕСПЛАТНО</li><li data-kz="✅ Жұмыс күндері 16:00–20:00">✅ По будням с 16:00 до 20:00</li></ul>
+  <div class="live" id="live"><i></i><span id="liveT">…</span></div>
+  <p class="small" data-kz="Кокпитіңді алып үлгер! 🔥">Успей занять свой кокпит! 🔥</p>
+ </div>
+ <div class="promo-r rv"><img src="img/promo.webp" alt="Акция 1+1 RACEHUB"></div>
+</section>
+
+<!-- CREW: their reels -->
+<section class="crew">
+ <p class="sec-k">04 / <span data-kz="Біздің команда">Наша команда</span></p>
+ <h2 class="big" data-kz="Кеңестер, мемдер және жылдам айналымдар.">Советы, мемы и быстрые круги.</h2>
+ <div class="reel" id="reel">
+  <figure><img src="img/zoomer.webp" alt=""><figcaption data-kz="Колкий зумер">Колкий зумер</figcaption></figure>
+  <figure><img src="img/mill.webp" alt=""><figcaption data-kz="Миллениалдан кеңестер">Советы от Миллениала</figcaption></figure>
+  <figure><img src="img/newc.webp" alt=""><figcaption data-kz="Жаңа кокпит?">Новый кокпит?</figcaption></figure>
+  <figure><img src="img/boss.webp" alt=""><figcaption data-kz="Үшінші бөлігін ол әрең өтеді">Третью часть ему трудно пройти</figcaption></figure>
+  <figure><img src="img/girl.webp" alt=""><figcaption>2K</figcaption></figure>
+ </div>
+</section>
+
+<!-- GRAND PRIX booking -->
+<section class="gp" id="gp">
+ <div class="flag"></div>
+ <div class="gp-in">
+  <p class="sec-k">05 / <span data-kz="Гран-при">Гран-при</span></p>
+  <h2 class="big" data-kz="Туған күн, корпоратив немесе жай кездесу.">День рождения, корпоратив или просто повод собраться.</h2>
+  <div class="form">
+   <label><span data-kz="Филиал">Филиал</span><div class="seg" id="br"><button class="on" data-v="Торайгырова 27">Торайгырова 27</button><button data-v="Аксай-2, 13Б">Аксай-2, 13Б</button></div></label>
+   <label><span data-kz="Формат">Формат</span><div class="seg" id="fmt"><button class="on" data-v="Заезд с друзьями" data-kz="Достармен">С друзьями</button><button data-v="День рождения" data-kz="Туған күн">День рождения</button><button data-v="Корпоратив">Корпоратив</button></div></label>
+   <div class="two"><label><span data-kz="Пилоттар">Пилотов</span><div class="cnt"><button id="dn">−</button><b id="n">4</b><button id="up">+</button></div></label>
+   <label><span data-kz="Күні">Дата</span><input type="date" id="d"></label></div>
+   <button class="btn" id="go" data-kz="Кокпитті брондау → WhatsApp">Забронировать кокпит → WhatsApp</button>
+   <p class="small" data-kz="Хабарлама көшіріледі. 22:00-ден кейін 18 жасқа толмағандарға кіруге болмайды.">Сообщение скопируется. После 22:00 лицам до 18 лет находиться в заведении нельзя.</p>
+  </div>
+ </div>
+</section>
+
+<!-- PITS: branches -->
+<section class="pits" id="pits">
+ <p class="sec-k">06 / <span data-kz="Филиалдар">Филиалы</span></p>
+ <div class="br2">
+  <a class="b rv" href="https://2gis.kz/almaty/search/%D0%A2%D0%BE%D1%80%D0%B0%D0%B9%D0%B3%D1%8B%D1%80%D0%BE%D0%B2%D0%B0%2027" target="_blank" rel="noopener"><img src="img/neon.webp" alt=""><div><small>P1</small><b>Торайгырова, 27</b><span data-kz="Жаңа зал (бұрын Байтұрсынов 104)">Новый зал (раньше были на Байтурсынова, 104)</span></div></a>
+  <a class="b rv" href="https://2gis.kz/almaty/search/%D0%90%D0%BA%D1%81%D0%B0%D0%B9-2%2013%D0%91" target="_blank" rel="noopener"><img src="img/march.webp" alt=""><div><small>P2</small><b>Аксай-2, 13Б</b><span data-kz="Екінші филиал">Второй филиал</span></div></a>
+ </div>
+ <div class="contact"><a href="tel:+77077766568">8 707 776 65 68</a><a href="https://wa.me/77077766568" target="_blank" rel="noopener">WhatsApp</a><a href="https://instagram.com/racehub_simracing" target="_blank" rel="noopener">@racehub_simracing</a></div>
+</section>
+<footer class="foot"><div class="chk"></div><p>RACEHUB · SIMRACING ALMATY</p></footer>
+<button id="sndhint" class="hint" data-kz="🔊 Мотор дыбысын қос">🔊 Включи звук мотора</button>
+<script src="assets/core.js"></script><script src="assets/app.js"></script>
+</body></html>
